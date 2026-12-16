@@ -136,8 +136,4 @@ More detail is in [`database/README.md`](database/README.md).
 
 ## Team
 
-Built as a DBMS / SQL course project at SRM Institute of Science and Technology.
-
-## License
-
-Add a license of your choice (for example MIT) before publishing.
+Built as a DBMS / SQL course
