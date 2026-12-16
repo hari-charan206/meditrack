@@ -6,7 +6,7 @@ MediTrack tracks medicines batch by batch, dispenses stock in FEFO order (First 
 
 ![MediTrack dashboard](docs/screenshots/dashboard.png)
 
-> Add your screenshots to `docs/screenshots/` (dashboard, billing, expiry monitor) and keep the file names above.
+*Dashboard: sales, stock value, expiry exposure and low-stock signals, live from the database.*
 
 ## Quick start (Docker)
 
