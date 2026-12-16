@@ -1,0 +1,12 @@
+export { default as authRoutes } from './auth.routes.js';
+export { default as userRoutes } from './user.routes.js';
+export { default as roleRoutes } from './role.routes.js';
+export { default as permissionRoutes } from './permission.routes.js';
+export { default as medicineRoutes } from './medicine.routes.js';
+export { default as batchRoutes } from './batch.routes.js';
+export { default as inventoryRoutes } from './inventory.routes.js';
+export { default as salesRoutes } from './sales.routes.js';
+export { default as purchaseRoutes } from './purchase.routes.js';
+export { default as supplierRoutes } from './supplier.routes.js';
+export { default as reportRoutes } from './report.routes.js';
+export { default as auditRoutes } from './audit.routes.js';
