@@ -21,7 +21,7 @@ import purchaseRoutes from './routes/purchase.routes.js';
 import supplierRoutes from './routes/supplier.routes.js';
 import reportRoutes from './routes/report.routes.js';
 import auditRoutes from './routes/audit.routes.js';
-
+//export
 export function createApp() {
   const app = express();
 
