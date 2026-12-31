@@ -8,7 +8,7 @@ import { requestContext, recordActor, requestLogger } from './middleware/audit.m
 import { authenticate } from './middleware/auth.middleware.js';
 import { loadLimits } from './middleware/limits.middleware.js';
 import { errorHandler, notFound } from './middleware/error.middleware.js';
-//
+
 import authRoutes from './routes/auth.routes.js';
 import userRoutes from './routes/user.routes.js';
 import roleRoutes from './routes/role.routes.js';
